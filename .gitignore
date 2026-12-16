@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (keep .env.example, never commit secrets)
+.env
+client/.env
+server/.env
+
+# Build outputs
+client/dist/
+
+# Runtime logs & local database files
+logs/
+*.log
+data/mongodb/
+server/tests/.tmp-mongo-db/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
