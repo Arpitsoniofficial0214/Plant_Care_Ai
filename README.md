@@ -205,3 +205,13 @@ Protected routes require `Authorization: Bearer <token>` (or the HTTP-only `plan
 
 **Arpit Soni**  
 GitHub: [@Arpitsoniofficial0214](https://github.com/Arpitsoniofficial0214/Plant_Care_Ai)
+
+---
+
+## 🌐 Localhost URLs (Run Locally & Open Directly)
+
+After running `npm run dev` in the project root, open these links directly in your browser:
+
+- **Plant Care AI App (React Frontend):** http://localhost:5173
+- **Backend API Server:** http://localhost:5000
+- **Backend Health Check:** http://localhost:5000/api/health
