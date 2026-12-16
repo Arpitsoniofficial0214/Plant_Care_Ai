@@ -1,4 +1,4 @@
-# 🌿 Plant Care AI — Smart Farm IQ (MERN Stack)
+# 🌿 Plant Care AI (MERN Stack)
 
 > **An end-to-end AI-powered Plant Pathology, Soil Intelligence, Crop Care, and Farmer Advisory platform built strictly on the MERN Stack (MongoDB, Express.js, React, Node.js).**
 
@@ -11,7 +11,7 @@
 
 ## 📖 1. Introduction
 
-**Plant Care AI (Smart Farm IQ)** is a full-stack agricultural and botanical intelligence platform designed to help **farmers, orchard growers, agronomists, and home gardeners** diagnose leaf diseases early, understand soil health, track plant watering/fertilizing schedules, verify government-approved chemical & organic remedies, and monitor Mandi/MSP crop prices — all from one unified web application.
+**Plant Care AI** is a full-stack agricultural and botanical intelligence platform designed to help **farmers, orchard growers, agronomists, and home gardeners** diagnose leaf diseases early, understand soil health, track plant watering/fertilizing schedules, verify government-approved chemical & organic remedies, and monitor Mandi/MSP crop prices — all from one unified web application.
 
 Instead of relying on guesswork or disconnected spreadsheets, users can upload a leaf photo (or soil clod photo), receive instant computer-vision pathology insights, listen to treatment instructions in **Hindi or English**, download a **per-plant PDF pathology report**, chat with a **context-aware AI plant doctor**, and manage their personal garden with automated watering reminders.
 
